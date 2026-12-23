@@ -31,29 +31,29 @@
 		<Compiler>
 			<Add option="-Wall" />
 		</Compiler>
-		<Unit filename="ia.c">
+		<Unit filename="src/ia.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="ia.h" />
-		<Unit filename="jeu.c">
+		<Unit filename="src/ia.h" />
+		<Unit filename="src/jeu.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="jeu.h" />
-		<Unit filename="main.c">
+		<Unit filename="src/jeu.h" />
+		<Unit filename="src/main.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="plateau.c">
+		<Unit filename="src/plateau.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="plateau.h" />
-		<Unit filename="regles.c">
+		<Unit filename="src/plateau.h" />
+		<Unit filename="src/regles.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="regles.h" />
-		<Unit filename="tsumego.c">
+		<Unit filename="src/regles.h" />
+		<Unit filename="src/tsumego.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="tsumego.h" />
+		<Unit filename="src/tsumego.h" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>
